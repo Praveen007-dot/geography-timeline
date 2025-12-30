@@ -1,0 +1,50 @@
+{
+    "unit": 1,
+    "title": "Foundations of Geography",
+    "subtitle": "Understanding the core principles and tools of geographic study",
+    "color": "forest",
+    "cards": [
+        {
+            "id": 1,
+            "title": "Definition of Geography",
+            "description": "Geography is the scientific study of Earth's landscapes, environments, and the relationships between people and their environments.",
+            "visual": "globe",
+            "examFocus": "Geography = 'Earth description' (Greek: geo = Earth, graphein = to write)"
+        },
+        {
+            "id": 2,
+            "title": "Scope of Geography",
+            "description": "Geography bridges natural and social sciences, covering physical features, human activities, spatial patterns, and environmental interactions.",
+            "visual": "compass",
+            "examFocus": "Two main branches: Physical Geography & Human Geography"
+        },
+        {
+            "id": 3,
+            "title": "Importance of Geography",
+            "description": "Essential for understanding climate change, resource management, urban planning, disaster preparedness, and global interconnections.",
+            "visual": "lightbulb",
+            "examFocus": "Geography helps solve real-world problems: environmental, social, and economic"
+        },
+        {
+            "id": 4,
+            "title": "Geographic Tools and Methods",
+            "description": "Maps, Globes, GPS, GIS (Geographic Information Systems), and Remote Sensing are the fundamental tools for geographic analysis.",
+            "visual": "tools",
+            "examFocus": "GPS = location finding | GIS = data analysis | Remote Sensing = satellite imagery"
+        },
+        {
+            "id": 5,
+            "title": "Five Themes of Geography",
+            "description": "Location, Place, Region, Movement, and Human–Environment Interaction form the foundational framework for geographic inquiry.",
+            "visual": "layers",
+            "examFocus": "Memorize all 5 themes: Location, Place, Region, Movement, Human-Environment Interaction"
+        },
+        {
+            "id": 6,
+            "title": "Structure of the Earth",
+            "description": "Earth consists of three main layers: the Crust (outer shell), Mantle (dense middle layer), and Core (iron-nickel center).",
+            "visual": "earth-layers",
+            "examFocus": "Crust (5-70 km) → Mantle (2,900 km) → Core (outer liquid + inner solid)"
+        }
+    ]
+}

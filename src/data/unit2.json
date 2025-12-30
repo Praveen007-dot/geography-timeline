@@ -1,0 +1,64 @@
+{
+    "unit": 2,
+    "title": "Physical Geography",
+    "subtitle": "Exploring Earth's natural systems, landforms, and environmental processes",
+    "color": "ocean",
+    "cards": [
+        {
+            "id": 1,
+            "title": "Plate Tectonics & Continental Drift",
+            "description": "Earth's lithosphere is divided into tectonic plates that float on the asthenosphere, causing earthquakes, volcanoes, and mountain formation.",
+            "visual": "plates",
+            "examFocus": "Wegener's Continental Drift (1912) → Modern Plate Tectonics theory"
+        },
+        {
+            "id": 2,
+            "title": "Major Landforms",
+            "description": "Mountains, plateaus, plains, and valleys are shaped by internal forces (tectonics) and external forces (erosion, weathering).",
+            "visual": "mountain",
+            "examFocus": "Internal forces = endogenic | External forces = exogenic"
+        },
+        {
+            "id": 3,
+            "title": "Hydrosphere",
+            "description": "All water on Earth including oceans (97%), glaciers, groundwater, lakes, rivers, and atmospheric water vapor.",
+            "visual": "water",
+            "examFocus": "Hydrological cycle: Evaporation → Condensation → Precipitation → Collection"
+        },
+        {
+            "id": 4,
+            "title": "Climate and Weather",
+            "description": "Weather is short-term atmospheric conditions; climate is long-term patterns. Both are influenced by latitude, altitude, and ocean currents.",
+            "visual": "weather",
+            "examFocus": "Weather = daily conditions | Climate = 30+ year average patterns"
+        },
+        {
+            "id": 5,
+            "title": "Ecosystems",
+            "description": "Communities of living organisms interacting with their physical environment, ranging from deserts to rainforests to marine systems.",
+            "visual": "ecosystem",
+            "examFocus": "Ecosystem = Biotic (living) + Abiotic (non-living) components"
+        },
+        {
+            "id": 6,
+            "title": "Biodiversity",
+            "description": "The variety of life on Earth at genetic, species, and ecosystem levels. Critical for ecosystem stability and human survival.",
+            "visual": "biodiversity",
+            "examFocus": "Three levels: Genetic diversity, Species diversity, Ecosystem diversity"
+        },
+        {
+            "id": 7,
+            "title": "Natural Resources",
+            "description": "Renewable (solar, wind, water) and non-renewable (fossil fuels, minerals) resources. Distribution is uneven; depletion is a global concern.",
+            "visual": "resources",
+            "examFocus": "Renewable = replenishable | Non-renewable = finite supply"
+        },
+        {
+            "id": 8,
+            "title": "Environmental Hazards",
+            "description": "Natural disasters (earthquakes, floods, cyclones) and human-induced hazards (pollution, deforestation) that threaten life and property.",
+            "visual": "hazard",
+            "examFocus": "Natural hazards become disasters when they impact human settlements"
+        }
+    ]
+}

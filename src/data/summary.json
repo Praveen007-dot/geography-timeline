@@ -1,0 +1,51 @@
+{
+    "title": "Final Summary",
+    "subtitle": "Key Takeaways & Exam Preparation Guide",
+    "units": [
+        {
+            "unit": 1,
+            "title": "Foundations of Geography",
+            "keyPoints": [
+                "Geography = Study of Earth's landscapes, environments, and human-environment relationships",
+                "Two branches: Physical Geography & Human Geography",
+                "Five Themes: Location, Place, Region, Movement, Human-Environment Interaction",
+                "Key tools: Maps, GPS, GIS, Remote Sensing",
+                "Earth's layers: Crust → Mantle → Core"
+            ],
+            "examTip": "Remember the Greek origin: Geo (Earth) + Graphein (to describe)"
+        },
+        {
+            "unit": 2,
+            "title": "Physical Geography",
+            "keyPoints": [
+                "Plate Tectonics explains earthquakes, volcanoes, and mountain formation",
+                "Landforms shaped by endogenic (internal) and exogenic (external) forces",
+                "Hydrosphere: 97% oceans, 3% freshwater",
+                "Weather ≠ Climate (short-term vs. long-term)",
+                "Ecosystems = Biotic + Abiotic components",
+                "Resources: Renewable vs. Non-renewable"
+            ],
+            "examTip": "Distinguish between weathering (breakdown) and erosion (transport)"
+        },
+        {
+            "unit": 3,
+            "title": "Human Geography",
+            "keyPoints": [
+                "Population distribution influenced by climate, water, soil, economy",
+                "Demographic Transition Model: 4 stages of population change",
+                "Cultural diffusion: Relocation, Expansion, Hierarchical, Stimulus",
+                "Migration: Push factors (negative) vs. Pull factors (positive)",
+                "Urbanization: Global trend toward urban living (~56% in 2023)",
+                "Globalization: Benefits and challenges of interconnection"
+            ],
+            "examTip": "Know the difference between ethnic and universalizing religions"
+        }
+    ],
+    "examReminders": [
+        "Define all key terms precisely — marks often depend on exact definitions",
+        "Use examples to support your answers wherever possible",
+        "Draw neat diagrams for Earth's structure, hydrological cycle, and demographic transition",
+        "Connect concepts across units — geography is interconnected",
+        "Time management: Allocate marks-based time to each question"
+    ]
+}

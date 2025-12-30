@@ -1,0 +1,71 @@
+{
+    "unit": 3,
+    "title": "Human Geography",
+    "subtitle": "Understanding human populations, cultures, and spatial organization",
+    "color": "brown",
+    "cards": [
+        {
+            "id": 1,
+            "title": "Population Distribution",
+            "description": "People are unevenly distributed across Earth, concentrated in fertile plains, coastal areas, and regions with favorable climates.",
+            "visual": "population",
+            "examFocus": "Factors: Climate, water availability, soil fertility, economic opportunities"
+        },
+        {
+            "id": 2,
+            "title": "Population Growth",
+            "description": "Population growth is determined by birth rate, death rate, and migration. The demographic transition model explains population changes.",
+            "visual": "growth",
+            "examFocus": "Growth Rate = (Births - Deaths + Net Migration) / Total Population"
+        },
+        {
+            "id": 3,
+            "title": "Cultural Landscapes",
+            "description": "The visible imprint of human activity on the natural landscape, including buildings, agricultural patterns, and transportation networks.",
+            "visual": "landscape",
+            "examFocus": "Cultural landscape = Natural landscape + Human modifications"
+        },
+        {
+            "id": 4,
+            "title": "Cultural Diffusion",
+            "description": "The spread of cultural elements (ideas, practices, innovations) from one group or region to another through contact and communication.",
+            "visual": "diffusion",
+            "examFocus": "Types: Relocation, Expansion (contagious, hierarchical, stimulus)"
+        },
+        {
+            "id": 5,
+            "title": "Language, Religion & Ethnicity",
+            "description": "Three major markers of cultural identity that shape communities, create regions, and influence human behavior and spatial patterns.",
+            "visual": "culture",
+            "examFocus": "Language families | World religions | Ethnic vs. Universalizing religions"
+        },
+        {
+            "id": 6,
+            "title": "Urban and Rural Landscapes",
+            "description": "Urban areas are densely populated with diverse economic activities; rural areas are characterized by agriculture and lower population density.",
+            "visual": "urban-rural",
+            "examFocus": "Urban = high density, secondary/tertiary sectors | Rural = low density, primary sector"
+        },
+        {
+            "id": 7,
+            "title": "Migration",
+            "description": "The movement of people from one place to another, driven by push factors (war, poverty) and pull factors (jobs, safety).",
+            "visual": "migration",
+            "examFocus": "Push factors = negative at origin | Pull factors = positive at destination"
+        },
+        {
+            "id": 8,
+            "title": "Urbanization",
+            "description": "The increasing proportion of population living in urban areas. Causes include industrialization, rural-urban migration, and natural growth.",
+            "visual": "urbanization",
+            "examFocus": "Urbanization rate: World ~56% urban (2023) | Challenges: housing, traffic, pollution"
+        },
+        {
+            "id": 9,
+            "title": "Globalization and Its Impacts",
+            "description": "The increasing interconnection of economies, cultures, and politics worldwide through trade, technology, and communication.",
+            "visual": "globalization",
+            "examFocus": "Positive: economic growth, cultural exchange | Negative: inequality, cultural homogenization"
+        }
+    ]
+}
